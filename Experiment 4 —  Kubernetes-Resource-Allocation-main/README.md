@@ -44,7 +44,7 @@ Increasing the number of replicas increases the total configured resource reques
 
 ## 3. Kubernetes Architecture Diagram
 
-![Kubernetes Architecture](kubernetes-architecture.png)
+![Kubernetes Architecture](./Kubernetes-architecture.png)
 
 *Figure 1: Architecture of the three-node Kubernetes
 cluster showing resource allocation, Pod scheduling,
